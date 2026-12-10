@@ -1,0 +1,8 @@
+Advanced Reinforcement Learning & Role-Based Prompt Enhancement: ACP setup
+
+1. Open this folder in VS Code, open a terminal and run:  pip install openai
+2. Get a free Groq API key at https://console.groq.com/keys and paste it into config.py.
+3. Run:  python main.py   (it already works), then finish the TODOs in main.py.
+4. Read the ACP instructions on your dashboard for what to try and the reflection questions.
+If a model is busy, wait a minute (free plan: 30 requests a minute) or change MODELS in groq.py (see models.md).
+config.py is in .gitignore, so your key is not uploaded when you publish to GitHub.
